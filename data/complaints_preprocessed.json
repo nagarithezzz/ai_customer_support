@@ -1,0 +1,2211 @@
+[
+  {
+    "original": {
+      "Trouble": "Product arrived damaged",
+      "Category": "Returns",
+      "Solution": "Request return within 7 days",
+      "Alternate Solution": "Offer partial refund",
+      "Company Response": "We’re sorry your product arrived damaged. Please initiate a return within 7 days for a full refund."
+    },
+    "cleaned_text": "product arrived damaged returns request return within 7 days offer partial refund were sorry your product arrived damaged please initiate a return within 7 days for a full refund",
+    "tokens": [
+      "product",
+      "arrived",
+      "damaged",
+      "returns",
+      "request",
+      "return",
+      "within",
+      "7",
+      "days",
+      "offer",
+      "partial",
+      "refund",
+      "were",
+      "sorry",
+      "your",
+      "product",
+      "arrived",
+      "damaged",
+      "please",
+      "initiate",
+      "a",
+      "return",
+      "within",
+      "7",
+      "days",
+      "for",
+      "a",
+      "full",
+      "refund"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Item broken on arrival",
+      "Category": "Returns",
+      "Solution": "Initiate replacement",
+      "Alternate Solution": "Offer refund",
+      "Company Response": "Apologies for the damaged item. We will arrange a replacement immediately."
+    },
+    "cleaned_text": "item broken on arrival returns initiate replacement offer refund apologies for the damaged item we will arrange a replacement immediately",
+    "tokens": [
+      "item",
+      "broken",
+      "on",
+      "arrival",
+      "returns",
+      "initiate",
+      "replacement",
+      "offer",
+      "refund",
+      "apologies",
+      "for",
+      "the",
+      "damaged",
+      "item",
+      "we",
+      "will",
+      "arrange",
+      "a",
+      "replacement",
+      "immediately"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Received defective product",
+      "Category": "Returns",
+      "Solution": "Process return request",
+      "Alternate Solution": "Provide discount",
+      "Company Response": "We regret the inconvenience. Please return the defective product for a resolution."
+    },
+    "cleaned_text": "received defective product returns process return request provide discount we regret the inconvenience please return the defective product for a resolution",
+    "tokens": [
+      "received",
+      "defective",
+      "product",
+      "returns",
+      "process",
+      "return",
+      "request",
+      "provide",
+      "discount",
+      "we",
+      "regret",
+      "the",
+      "inconvenience",
+      "please",
+      "return",
+      "the",
+      "defective",
+      "product",
+      "for",
+      "a",
+      "resolution"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Wrong item delivered",
+      "Category": "Returns",
+      "Solution": "Arrange replacement",
+      "Alternate Solution": "Issue refund",
+      "Company Response": "We apologize for the incorrect item. A replacement has been initiated."
+    },
+    "cleaned_text": "wrong item delivered returns arrange replacement issue refund we apologize for the incorrect item a replacement has been initiated",
+    "tokens": [
+      "wrong",
+      "item",
+      "delivered",
+      "returns",
+      "arrange",
+      "replacement",
+      "issue",
+      "refund",
+      "we",
+      "apologize",
+      "for",
+      "the",
+      "incorrect",
+      "item",
+      "a",
+      "replacement",
+      "has",
+      "been",
+      "initiated"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Missing item in package",
+      "Category": "Returns",
+      "Solution": "Verify and refund",
+      "Alternate Solution": "Ship missing item",
+      "Company Response": "We’re sorry an item was missing. We will process your refund shortly."
+    },
+    "cleaned_text": "missing item in package returns verify and refund ship missing item were sorry an item was missing we will process your refund shortly",
+    "tokens": [
+      "missing",
+      "item",
+      "in",
+      "package",
+      "returns",
+      "verify",
+      "and",
+      "refund",
+      "ship",
+      "missing",
+      "item",
+      "were",
+      "sorry",
+      "an",
+      "item",
+      "was",
+      "missing",
+      "we",
+      "will",
+      "process",
+      "your",
+      "refund",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Size mismatch in order",
+      "Category": "Returns",
+      "Solution": "Exchange item",
+      "Alternate Solution": "Offer refund",
+      "Company Response": "Please initiate a size exchange. We’re happy to assist further."
+    },
+    "cleaned_text": "size mismatch in order returns exchange item offer refund please initiate a size exchange were happy to assist further",
+    "tokens": [
+      "size",
+      "mismatch",
+      "in",
+      "order",
+      "returns",
+      "exchange",
+      "item",
+      "offer",
+      "refund",
+      "please",
+      "initiate",
+      "a",
+      "size",
+      "exchange",
+      "were",
+      "happy",
+      "to",
+      "assist",
+      "further"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Product not as described",
+      "Category": "Returns",
+      "Solution": "Return item",
+      "Alternate Solution": "Partial refund",
+      "Company Response": "We apologize for the mismatch. You may return the product for a refund."
+    },
+    "cleaned_text": "product not as described returns return item partial refund we apologize for the mismatch you may return the product for a refund",
+    "tokens": [
+      "product",
+      "not",
+      "as",
+      "described",
+      "returns",
+      "return",
+      "item",
+      "partial",
+      "refund",
+      "we",
+      "apologize",
+      "for",
+      "the",
+      "mismatch",
+      "you",
+      "may",
+      "return",
+      "the",
+      "product",
+      "for",
+      "a",
+      "refund"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Return request rejected",
+      "Category": "Returns",
+      "Solution": "Re-evaluate request",
+      "Alternate Solution": "Escalate case",
+      "Company Response": "We are reviewing your return request again and will update you shortly."
+    },
+    "cleaned_text": "return request rejected returns reevaluate request escalate case we are reviewing your return request again and will update you shortly",
+    "tokens": [
+      "return",
+      "request",
+      "rejected",
+      "returns",
+      "reevaluate",
+      "request",
+      "escalate",
+      "case",
+      "we",
+      "are",
+      "reviewing",
+      "your",
+      "return",
+      "request",
+      "again",
+      "and",
+      "will",
+      "update",
+      "you",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Return pickup not done",
+      "Category": "Returns",
+      "Solution": "Reschedule pickup",
+      "Alternate Solution": "Cancel return",
+      "Company Response": "We’re arranging another pickup attempt at your convenience."
+    },
+    "cleaned_text": "return pickup not done returns reschedule pickup cancel return were arranging another pickup attempt at your convenience",
+    "tokens": [
+      "return",
+      "pickup",
+      "not",
+      "done",
+      "returns",
+      "reschedule",
+      "pickup",
+      "cancel",
+      "return",
+      "were",
+      "arranging",
+      "another",
+      "pickup",
+      "attempt",
+      "at",
+      "your",
+      "convenience"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Damaged item after few days",
+      "Category": "Returns",
+      "Solution": "Check warranty",
+      "Alternate Solution": "Partial refund",
+      "Company Response": "Please share details. We will check warranty coverage for resolution."
+    },
+    "cleaned_text": "damaged item after few days returns check warranty partial refund please share details we will check warranty coverage for resolution",
+    "tokens": [
+      "damaged",
+      "item",
+      "after",
+      "few",
+      "days",
+      "returns",
+      "check",
+      "warranty",
+      "partial",
+      "refund",
+      "please",
+      "share",
+      "details",
+      "we",
+      "will",
+      "check",
+      "warranty",
+      "coverage",
+      "for",
+      "resolution"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order delayed",
+      "Category": "Delivery",
+      "Solution": "Update delivery timeline",
+      "Alternate Solution": "Provide coupon",
+      "Company Response": "We regret the delay. Your order will arrive soon."
+    },
+    "cleaned_text": "order delayed delivery update delivery timeline provide coupon we regret the delay your order will arrive soon",
+    "tokens": [
+      "order",
+      "delayed",
+      "delivery",
+      "update",
+      "delivery",
+      "timeline",
+      "provide",
+      "coupon",
+      "we",
+      "regret",
+      "the",
+      "delay",
+      "your",
+      "order",
+      "will",
+      "arrive",
+      "soon"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Late delivery issue",
+      "Category": "Delivery",
+      "Solution": "Check tracking",
+      "Alternate Solution": "Compensation coupon",
+      "Company Response": "We apologize for the delay and appreciate your patience."
+    },
+    "cleaned_text": "late delivery issue delivery check tracking compensation coupon we apologize for the delay and appreciate your patience",
+    "tokens": [
+      "late",
+      "delivery",
+      "issue",
+      "delivery",
+      "check",
+      "tracking",
+      "compensation",
+      "coupon",
+      "we",
+      "apologize",
+      "for",
+      "the",
+      "delay",
+      "and",
+      "appreciate",
+      "your",
+      "patience"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order not delivered yet",
+      "Category": "Delivery",
+      "Solution": "Contact courier",
+      "Alternate Solution": "Escalate issue",
+      "Company Response": "We are checking with our delivery partner and will update you shortly."
+    },
+    "cleaned_text": "order not delivered yet delivery contact courier escalate issue we are checking with our delivery partner and will update you shortly",
+    "tokens": [
+      "order",
+      "not",
+      "delivered",
+      "yet",
+      "delivery",
+      "contact",
+      "courier",
+      "escalate",
+      "issue",
+      "we",
+      "are",
+      "checking",
+      "with",
+      "our",
+      "delivery",
+      "partner",
+      "and",
+      "will",
+      "update",
+      "you",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Tracking not updated",
+      "Category": "Delivery",
+      "Solution": "Inform delay",
+      "Alternate Solution": "Contact courier",
+      "Company Response": "Tracking updates may be delayed. We’re verifying with courier."
+    },
+    "cleaned_text": "tracking not updated delivery inform delay contact courier tracking updates may be delayed were verifying with courier",
+    "tokens": [
+      "tracking",
+      "not",
+      "updated",
+      "delivery",
+      "inform",
+      "delay",
+      "contact",
+      "courier",
+      "tracking",
+      "updates",
+      "may",
+      "be",
+      "delayed",
+      "were",
+      "verifying",
+      "with",
+      "courier"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Delivery reschedule request",
+      "Category": "Delivery",
+      "Solution": "Update delivery slot",
+      "Alternate Solution": "Cancel order",
+      "Company Response": "Your delivery has been rescheduled as requested."
+    },
+    "cleaned_text": "delivery reschedule request delivery update delivery slot cancel order your delivery has been rescheduled as requested",
+    "tokens": [
+      "delivery",
+      "reschedule",
+      "request",
+      "delivery",
+      "update",
+      "delivery",
+      "slot",
+      "cancel",
+      "order",
+      "your",
+      "delivery",
+      "has",
+      "been",
+      "rescheduled",
+      "as",
+      "requested"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Delivery agent not reachable",
+      "Category": "Delivery",
+      "Solution": "Contact courier",
+      "Alternate Solution": "Reschedule delivery",
+      "Company Response": "We’re coordinating with the delivery team to resolve this."
+    },
+    "cleaned_text": "delivery agent not reachable delivery contact courier reschedule delivery were coordinating with the delivery team to resolve this",
+    "tokens": [
+      "delivery",
+      "agent",
+      "not",
+      "reachable",
+      "delivery",
+      "contact",
+      "courier",
+      "reschedule",
+      "delivery",
+      "were",
+      "coordinating",
+      "with",
+      "the",
+      "delivery",
+      "team",
+      "to",
+      "resolve",
+      "this"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order marked delivered but not received",
+      "Category": "Delivery",
+      "Solution": "Investigate issue",
+      "Alternate Solution": "Refund after verification",
+      "Company Response": "We will investigate this issue and update you soon."
+    },
+    "cleaned_text": "order marked delivered but not received delivery investigate issue refund after verification we will investigate this issue and update you soon",
+    "tokens": [
+      "order",
+      "marked",
+      "delivered",
+      "but",
+      "not",
+      "received",
+      "delivery",
+      "investigate",
+      "issue",
+      "refund",
+      "after",
+      "verification",
+      "we",
+      "will",
+      "investigate",
+      "this",
+      "issue",
+      "and",
+      "update",
+      "you",
+      "soon"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Delivery delayed due to weather",
+      "Category": "Delivery",
+      "Solution": "Inform delay",
+      "Alternate Solution": "Provide coupon",
+      "Company Response": "We regret the delay due to weather conditions."
+    },
+    "cleaned_text": "delivery delayed due to weather delivery inform delay provide coupon we regret the delay due to weather conditions",
+    "tokens": [
+      "delivery",
+      "delayed",
+      "due",
+      "to",
+      "weather",
+      "delivery",
+      "inform",
+      "delay",
+      "provide",
+      "coupon",
+      "we",
+      "regret",
+      "the",
+      "delay",
+      "due",
+      "to",
+      "weather",
+      "conditions"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Delivery failed attempt",
+      "Category": "Delivery",
+      "Solution": "Reschedule delivery",
+      "Alternate Solution": "Cancel order",
+      "Company Response": "We will attempt delivery again at your convenience."
+    },
+    "cleaned_text": "delivery failed attempt delivery reschedule delivery cancel order we will attempt delivery again at your convenience",
+    "tokens": [
+      "delivery",
+      "failed",
+      "attempt",
+      "delivery",
+      "reschedule",
+      "delivery",
+      "cancel",
+      "order",
+      "we",
+      "will",
+      "attempt",
+      "delivery",
+      "again",
+      "at",
+      "your",
+      "convenience"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Wrong delivery address used",
+      "Category": "Delivery",
+      "Solution": "Correct address",
+      "Alternate Solution": "Assist return",
+      "Company Response": "We are reviewing the address issue and will assist further."
+    },
+    "cleaned_text": "wrong delivery address used delivery correct address assist return we are reviewing the address issue and will assist further",
+    "tokens": [
+      "wrong",
+      "delivery",
+      "address",
+      "used",
+      "delivery",
+      "correct",
+      "address",
+      "assist",
+      "return",
+      "we",
+      "are",
+      "reviewing",
+      "the",
+      "address",
+      "issue",
+      "and",
+      "will",
+      "assist",
+      "further"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Payment deducted but order failed",
+      "Category": "Payments",
+      "Solution": "Process refund",
+      "Alternate Solution": "Escalate bank",
+      "Company Response": "Your refund will be processed within 5 business days."
+    },
+    "cleaned_text": "payment deducted but order failed payments process refund escalate bank your refund will be processed within 5 business days",
+    "tokens": [
+      "payment",
+      "deducted",
+      "but",
+      "order",
+      "failed",
+      "payments",
+      "process",
+      "refund",
+      "escalate",
+      "bank",
+      "your",
+      "refund",
+      "will",
+      "be",
+      "processed",
+      "within",
+      "5",
+      "business",
+      "days"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Double payment charged",
+      "Category": "Payments",
+      "Solution": "Refund duplicate",
+      "Alternate Solution": "Escalate issue",
+      "Company Response": "We will refund the duplicate payment shortly."
+    },
+    "cleaned_text": "double payment charged payments refund duplicate escalate issue we will refund the duplicate payment shortly",
+    "tokens": [
+      "double",
+      "payment",
+      "charged",
+      "payments",
+      "refund",
+      "duplicate",
+      "escalate",
+      "issue",
+      "we",
+      "will",
+      "refund",
+      "the",
+      "duplicate",
+      "payment",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Refund not received",
+      "Category": "Payments",
+      "Solution": "Check refund status",
+      "Alternate Solution": "Escalate finance",
+      "Company Response": "Your refund is in process and will reflect soon."
+    },
+    "cleaned_text": "refund not received payments check refund status escalate finance your refund is in process and will reflect soon",
+    "tokens": [
+      "refund",
+      "not",
+      "received",
+      "payments",
+      "check",
+      "refund",
+      "status",
+      "escalate",
+      "finance",
+      "your",
+      "refund",
+      "is",
+      "in",
+      "process",
+      "and",
+      "will",
+      "reflect",
+      "soon"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Payment failed repeatedly",
+      "Category": "Payments",
+      "Solution": "Try different method",
+      "Alternate Solution": "Contact bank",
+      "Company Response": "Please try another payment method or contact your bank."
+    },
+    "cleaned_text": "payment failed repeatedly payments try different method contact bank please try another payment method or contact your bank",
+    "tokens": [
+      "payment",
+      "failed",
+      "repeatedly",
+      "payments",
+      "try",
+      "different",
+      "method",
+      "contact",
+      "bank",
+      "please",
+      "try",
+      "another",
+      "payment",
+      "method",
+      "or",
+      "contact",
+      "your",
+      "bank"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Incorrect billing amount",
+      "Category": "Payments",
+      "Solution": "Verify invoice",
+      "Alternate Solution": "Refund excess",
+      "Company Response": "We are correcting the billing discrepancy."
+    },
+    "cleaned_text": "incorrect billing amount payments verify invoice refund excess we are correcting the billing discrepancy",
+    "tokens": [
+      "incorrect",
+      "billing",
+      "amount",
+      "payments",
+      "verify",
+      "invoice",
+      "refund",
+      "excess",
+      "we",
+      "are",
+      "correcting",
+      "the",
+      "billing",
+      "discrepancy"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Refund delayed",
+      "Category": "Payments",
+      "Solution": "Inform processing time",
+      "Alternate Solution": "Escalate case",
+      "Company Response": "Refunds take 5–7 days. We appreciate your patience."
+    },
+    "cleaned_text": "refund delayed payments inform processing time escalate case refunds take 57 days we appreciate your patience",
+    "tokens": [
+      "refund",
+      "delayed",
+      "payments",
+      "inform",
+      "processing",
+      "time",
+      "escalate",
+      "case",
+      "refunds",
+      "take",
+      "57",
+      "days",
+      "we",
+      "appreciate",
+      "your",
+      "patience"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Payment pending",
+      "Category": "Payments",
+      "Solution": "Check gateway",
+      "Alternate Solution": "Retry payment",
+      "Company Response": "Your payment is under processing. Please wait."
+    },
+    "cleaned_text": "payment pending payments check gateway retry payment your payment is under processing please wait",
+    "tokens": [
+      "payment",
+      "pending",
+      "payments",
+      "check",
+      "gateway",
+      "retry",
+      "payment",
+      "your",
+      "payment",
+      "is",
+      "under",
+      "processing",
+      "please",
+      "wait"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Refund rejected",
+      "Category": "Payments",
+      "Solution": "Check eligibility",
+      "Alternate Solution": "Escalate review",
+      "Company Response": "We are reviewing your refund request again."
+    },
+    "cleaned_text": "refund rejected payments check eligibility escalate review we are reviewing your refund request again",
+    "tokens": [
+      "refund",
+      "rejected",
+      "payments",
+      "check",
+      "eligibility",
+      "escalate",
+      "review",
+      "we",
+      "are",
+      "reviewing",
+      "your",
+      "refund",
+      "request",
+      "again"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Wallet amount not updated",
+      "Category": "Payments",
+      "Solution": "Refresh account",
+      "Alternate Solution": "Manual update",
+      "Company Response": "We are updating your wallet balance shortly."
+    },
+    "cleaned_text": "wallet amount not updated payments refresh account manual update we are updating your wallet balance shortly",
+    "tokens": [
+      "wallet",
+      "amount",
+      "not",
+      "updated",
+      "payments",
+      "refresh",
+      "account",
+      "manual",
+      "update",
+      "we",
+      "are",
+      "updating",
+      "your",
+      "wallet",
+      "balance",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Cashback not credited",
+      "Category": "Payments",
+      "Solution": "Verify eligibility",
+      "Alternate Solution": "Manual credit",
+      "Company Response": "Your cashback will be credited after verification."
+    },
+    "cleaned_text": "cashback not credited payments verify eligibility manual credit your cashback will be credited after verification",
+    "tokens": [
+      "cashback",
+      "not",
+      "credited",
+      "payments",
+      "verify",
+      "eligibility",
+      "manual",
+      "credit",
+      "your",
+      "cashback",
+      "will",
+      "be",
+      "credited",
+      "after",
+      "verification"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Unable to login",
+      "Category": "Account",
+      "Solution": "Reset password",
+      "Alternate Solution": "Manual reset",
+      "Company Response": "Please reset your password using the link provided."
+    },
+    "cleaned_text": "unable to login account reset password manual reset please reset your password using the link provided",
+    "tokens": [
+      "unable",
+      "to",
+      "login",
+      "account",
+      "reset",
+      "password",
+      "manual",
+      "reset",
+      "please",
+      "reset",
+      "your",
+      "password",
+      "using",
+      "the",
+      "link",
+      "provided"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Forgot password",
+      "Category": "Account",
+      "Solution": "Send reset link",
+      "Alternate Solution": "Verify identity",
+      "Company Response": "We have sent a password reset link to your email."
+    },
+    "cleaned_text": "forgot password account send reset link verify identity we have sent a password reset link to your email",
+    "tokens": [
+      "forgot",
+      "password",
+      "account",
+      "send",
+      "reset",
+      "link",
+      "verify",
+      "identity",
+      "we",
+      "have",
+      "sent",
+      "a",
+      "password",
+      "reset",
+      "link",
+      "to",
+      "your",
+      "email"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Account locked",
+      "Category": "Account",
+      "Solution": "Unlock account",
+      "Alternate Solution": "Wait and retry",
+      "Company Response": "Your account will be unlocked shortly."
+    },
+    "cleaned_text": "account locked account unlock account wait and retry your account will be unlocked shortly",
+    "tokens": [
+      "account",
+      "locked",
+      "account",
+      "unlock",
+      "account",
+      "wait",
+      "and",
+      "retry",
+      "your",
+      "account",
+      "will",
+      "be",
+      "unlocked",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Account hacked",
+      "Category": "Account",
+      "Solution": "Secure account",
+      "Alternate Solution": "Reset credentials",
+      "Company Response": "We have secured your account. Please reset your password."
+    },
+    "cleaned_text": "account hacked account secure account reset credentials we have secured your account please reset your password",
+    "tokens": [
+      "account",
+      "hacked",
+      "account",
+      "secure",
+      "account",
+      "reset",
+      "credentials",
+      "we",
+      "have",
+      "secured",
+      "your",
+      "account",
+      "please",
+      "reset",
+      "your",
+      "password"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Email not received",
+      "Category": "Account",
+      "Solution": "Check spam",
+      "Alternate Solution": "Resend email",
+      "Company Response": "Please check spam folder or request a resend."
+    },
+    "cleaned_text": "email not received account check spam resend email please check spam folder or request a resend",
+    "tokens": [
+      "email",
+      "not",
+      "received",
+      "account",
+      "check",
+      "spam",
+      "resend",
+      "email",
+      "please",
+      "check",
+      "spam",
+      "folder",
+      "or",
+      "request",
+      "a",
+      "resend"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Account suspended",
+      "Category": "Account",
+      "Solution": "Review account",
+      "Alternate Solution": "Escalate support",
+      "Company Response": "We are reviewing your account suspension."
+    },
+    "cleaned_text": "account suspended account review account escalate support we are reviewing your account suspension",
+    "tokens": [
+      "account",
+      "suspended",
+      "account",
+      "review",
+      "account",
+      "escalate",
+      "support",
+      "we",
+      "are",
+      "reviewing",
+      "your",
+      "account",
+      "suspension"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Unable to update profile",
+      "Category": "Account",
+      "Solution": "Check system",
+      "Alternate Solution": "Manual update",
+      "Company Response": "We will assist you in updating your profile."
+    },
+    "cleaned_text": "unable to update profile account check system manual update we will assist you in updating your profile",
+    "tokens": [
+      "unable",
+      "to",
+      "update",
+      "profile",
+      "account",
+      "check",
+      "system",
+      "manual",
+      "update",
+      "we",
+      "will",
+      "assist",
+      "you",
+      "in",
+      "updating",
+      "your",
+      "profile"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Phone number change request",
+      "Category": "Account",
+      "Solution": "Verify identity",
+      "Alternate Solution": "Update number",
+      "Company Response": "Your request is being processed securely."
+    },
+    "cleaned_text": "phone number change request account verify identity update number your request is being processed securely",
+    "tokens": [
+      "phone",
+      "number",
+      "change",
+      "request",
+      "account",
+      "verify",
+      "identity",
+      "update",
+      "number",
+      "your",
+      "request",
+      "is",
+      "being",
+      "processed",
+      "securely"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Account inactive",
+      "Category": "Account",
+      "Solution": "Reactivate account",
+      "Alternate Solution": "Contact support",
+      "Company Response": "We have reactivated your account."
+    },
+    "cleaned_text": "account inactive account reactivate account contact support we have reactivated your account",
+    "tokens": [
+      "account",
+      "inactive",
+      "account",
+      "reactivate",
+      "account",
+      "contact",
+      "support",
+      "we",
+      "have",
+      "reactivated",
+      "your",
+      "account"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Multiple accounts created",
+      "Category": "Account",
+      "Solution": "Merge accounts",
+      "Alternate Solution": "Deactivate extra",
+      "Company Response": "We will help consolidate your accounts."
+    },
+    "cleaned_text": "multiple accounts created account merge accounts deactivate extra we will help consolidate your accounts",
+    "tokens": [
+      "multiple",
+      "accounts",
+      "created",
+      "account",
+      "merge",
+      "accounts",
+      "deactivate",
+      "extra",
+      "we",
+      "will",
+      "help",
+      "consolidate",
+      "your",
+      "accounts"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "App crashing",
+      "Category": "Technical",
+      "Solution": "Clear cache",
+      "Alternate Solution": "Update app",
+      "Company Response": "Please clear cache or update the app."
+    },
+    "cleaned_text": "app crashing technical clear cache update app please clear cache or update the app",
+    "tokens": [
+      "app",
+      "crashing",
+      "technical",
+      "clear",
+      "cache",
+      "update",
+      "app",
+      "please",
+      "clear",
+      "cache",
+      "or",
+      "update",
+      "the",
+      "app"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "App not loading",
+      "Category": "Technical",
+      "Solution": "Check internet",
+      "Alternate Solution": "Reinstall app",
+      "Company Response": "Ensure stable connection or reinstall app."
+    },
+    "cleaned_text": "app not loading technical check internet reinstall app ensure stable connection or reinstall app",
+    "tokens": [
+      "app",
+      "not",
+      "loading",
+      "technical",
+      "check",
+      "internet",
+      "reinstall",
+      "app",
+      "ensure",
+      "stable",
+      "connection",
+      "or",
+      "reinstall",
+      "app"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "App slow performance",
+      "Category": "Technical",
+      "Solution": "Close background apps",
+      "Alternate Solution": "Update app",
+      "Company Response": "Performance should improve after update."
+    },
+    "cleaned_text": "app slow performance technical close background apps update app performance should improve after update",
+    "tokens": [
+      "app",
+      "slow",
+      "performance",
+      "technical",
+      "close",
+      "background",
+      "apps",
+      "update",
+      "app",
+      "performance",
+      "should",
+      "improve",
+      "after",
+      "update"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Error during checkout",
+      "Category": "Technical",
+      "Solution": "Retry process",
+      "Alternate Solution": "Clear data",
+      "Company Response": "Please retry checkout after refreshing."
+    },
+    "cleaned_text": "error during checkout technical retry process clear data please retry checkout after refreshing",
+    "tokens": [
+      "error",
+      "during",
+      "checkout",
+      "technical",
+      "retry",
+      "process",
+      "clear",
+      "data",
+      "please",
+      "retry",
+      "checkout",
+      "after",
+      "refreshing"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "OTP not received",
+      "Category": "Technical",
+      "Solution": "Check network",
+      "Alternate Solution": "Resend OTP",
+      "Company Response": "We can resend the OTP upon request."
+    },
+    "cleaned_text": "otp not received technical check network resend otp we can resend the otp upon request",
+    "tokens": [
+      "otp",
+      "not",
+      "received",
+      "technical",
+      "check",
+      "network",
+      "resend",
+      "otp",
+      "we",
+      "can",
+      "resend",
+      "the",
+      "otp",
+      "upon",
+      "request"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "App freezing",
+      "Category": "Technical",
+      "Solution": "Clear cache",
+      "Alternate Solution": "Restart device",
+      "Company Response": "Restarting device may resolve the issue."
+    },
+    "cleaned_text": "app freezing technical clear cache restart device restarting device may resolve the issue",
+    "tokens": [
+      "app",
+      "freezing",
+      "technical",
+      "clear",
+      "cache",
+      "restart",
+      "device",
+      "restarting",
+      "device",
+      "may",
+      "resolve",
+      "the",
+      "issue"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Login session expired",
+      "Category": "Technical",
+      "Solution": "Re-login",
+      "Alternate Solution": "Update app",
+      "Company Response": "Please log in again to continue."
+    },
+    "cleaned_text": "login session expired technical relogin update app please log in again to continue",
+    "tokens": [
+      "login",
+      "session",
+      "expired",
+      "technical",
+      "relogin",
+      "update",
+      "app",
+      "please",
+      "log",
+      "in",
+      "again",
+      "to",
+      "continue"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "App update issue",
+      "Category": "Technical",
+      "Solution": "Reinstall app",
+      "Alternate Solution": "Rollback version",
+      "Company Response": "We recommend reinstalling the app."
+    },
+    "cleaned_text": "app update issue technical reinstall app rollback version we recommend reinstalling the app",
+    "tokens": [
+      "app",
+      "update",
+      "issue",
+      "technical",
+      "reinstall",
+      "app",
+      "rollback",
+      "version",
+      "we",
+      "recommend",
+      "reinstalling",
+      "the",
+      "app"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Notifications not working",
+      "Category": "Technical",
+      "Solution": "Check settings",
+      "Alternate Solution": "Reinstall app",
+      "Company Response": "Enable notifications in settings."
+    },
+    "cleaned_text": "notifications not working technical check settings reinstall app enable notifications in settings",
+    "tokens": [
+      "notifications",
+      "not",
+      "working",
+      "technical",
+      "check",
+      "settings",
+      "reinstall",
+      "app",
+      "enable",
+      "notifications",
+      "in",
+      "settings"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Payment page not loading",
+      "Category": "Technical",
+      "Solution": "Check connection",
+      "Alternate Solution": "Retry later",
+      "Company Response": "Please try again after some time."
+    },
+    "cleaned_text": "payment page not loading technical check connection retry later please try again after some time",
+    "tokens": [
+      "payment",
+      "page",
+      "not",
+      "loading",
+      "technical",
+      "check",
+      "connection",
+      "retry",
+      "later",
+      "please",
+      "try",
+      "again",
+      "after",
+      "some",
+      "time"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Coupon not working",
+      "Category": "Offers",
+      "Solution": "Check eligibility",
+      "Alternate Solution": "Provide alternate",
+      "Company Response": "Offer may not apply. We’ll assist with another."
+    },
+    "cleaned_text": "coupon not working offers check eligibility provide alternate offer may not apply well assist with another",
+    "tokens": [
+      "coupon",
+      "not",
+      "working",
+      "offers",
+      "check",
+      "eligibility",
+      "provide",
+      "alternate",
+      "offer",
+      "may",
+      "not",
+      "apply",
+      "well",
+      "assist",
+      "with",
+      "another"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Offer expired",
+      "Category": "Offers",
+      "Solution": "Verify expiry",
+      "Alternate Solution": "Provide new coupon",
+      "Company Response": "We’ll provide a new offer for you."
+    },
+    "cleaned_text": "offer expired offers verify expiry provide new coupon well provide a new offer for you",
+    "tokens": [
+      "offer",
+      "expired",
+      "offers",
+      "verify",
+      "expiry",
+      "provide",
+      "new",
+      "coupon",
+      "well",
+      "provide",
+      "a",
+      "new",
+      "offer",
+      "for",
+      "you"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Discount not applied",
+      "Category": "Offers",
+      "Solution": "Apply manually",
+      "Alternate Solution": "Provide coupon",
+      "Company Response": "Discount will be applied shortly."
+    },
+    "cleaned_text": "discount not applied offers apply manually provide coupon discount will be applied shortly",
+    "tokens": [
+      "discount",
+      "not",
+      "applied",
+      "offers",
+      "apply",
+      "manually",
+      "provide",
+      "coupon",
+      "discount",
+      "will",
+      "be",
+      "applied",
+      "shortly"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Cashback issue",
+      "Category": "Offers",
+      "Solution": "Verify eligibility",
+      "Alternate Solution": "Manual credit",
+      "Company Response": "We will credit cashback soon."
+    },
+    "cleaned_text": "cashback issue offers verify eligibility manual credit we will credit cashback soon",
+    "tokens": [
+      "cashback",
+      "issue",
+      "offers",
+      "verify",
+      "eligibility",
+      "manual",
+      "credit",
+      "we",
+      "will",
+      "credit",
+      "cashback",
+      "soon"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Promo code invalid",
+      "Category": "Offers",
+      "Solution": "Check code",
+      "Alternate Solution": "Provide alternate",
+      "Company Response": "Please try another valid promo code."
+    },
+    "cleaned_text": "promo code invalid offers check code provide alternate please try another valid promo code",
+    "tokens": [
+      "promo",
+      "code",
+      "invalid",
+      "offers",
+      "check",
+      "code",
+      "provide",
+      "alternate",
+      "please",
+      "try",
+      "another",
+      "valid",
+      "promo",
+      "code"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Offer not visible",
+      "Category": "Offers",
+      "Solution": "Check eligibility",
+      "Alternate Solution": "Enable manually",
+      "Company Response": "We will check and update the offer."
+    },
+    "cleaned_text": "offer not visible offers check eligibility enable manually we will check and update the offer",
+    "tokens": [
+      "offer",
+      "not",
+      "visible",
+      "offers",
+      "check",
+      "eligibility",
+      "enable",
+      "manually",
+      "we",
+      "will",
+      "check",
+      "and",
+      "update",
+      "the",
+      "offer"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Offer not applicable",
+      "Category": "Offers",
+      "Solution": "Explain rules",
+      "Alternate Solution": "Provide alternate",
+      "Company Response": "Offer conditions may not be met."
+    },
+    "cleaned_text": "offer not applicable offers explain rules provide alternate offer conditions may not be met",
+    "tokens": [
+      "offer",
+      "not",
+      "applicable",
+      "offers",
+      "explain",
+      "rules",
+      "provide",
+      "alternate",
+      "offer",
+      "conditions",
+      "may",
+      "not",
+      "be",
+      "met"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Multiple offers conflict",
+      "Category": "Offers",
+      "Solution": "Apply best offer",
+      "Alternate Solution": "Explain policy",
+      "Company Response": "Best available offer has been applied."
+    },
+    "cleaned_text": "multiple offers conflict offers apply best offer explain policy best available offer has been applied",
+    "tokens": [
+      "multiple",
+      "offers",
+      "conflict",
+      "offers",
+      "apply",
+      "best",
+      "offer",
+      "explain",
+      "policy",
+      "best",
+      "available",
+      "offer",
+      "has",
+      "been",
+      "applied"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Discount mismatch",
+      "Category": "Offers",
+      "Solution": "Correct pricing",
+      "Alternate Solution": "Manual fix",
+      "Company Response": "We are correcting the pricing."
+    },
+    "cleaned_text": "discount mismatch offers correct pricing manual fix we are correcting the pricing",
+    "tokens": [
+      "discount",
+      "mismatch",
+      "offers",
+      "correct",
+      "pricing",
+      "manual",
+      "fix",
+      "we",
+      "are",
+      "correcting",
+      "the",
+      "pricing"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Referral bonus missing",
+      "Category": "Offers",
+      "Solution": "Verify referral",
+      "Alternate Solution": "Manual credit",
+      "Company Response": "Referral bonus will be credited."
+    },
+    "cleaned_text": "referral bonus missing offers verify referral manual credit referral bonus will be credited",
+    "tokens": [
+      "referral",
+      "bonus",
+      "missing",
+      "offers",
+      "verify",
+      "referral",
+      "manual",
+      "credit",
+      "referral",
+      "bonus",
+      "will",
+      "be",
+      "credited"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order placed by mistake",
+      "Category": "Orders",
+      "Solution": "Cancel order",
+      "Alternate Solution": "Contact support",
+      "Company Response": "Your order has been cancelled."
+    },
+    "cleaned_text": "order placed by mistake orders cancel order contact support your order has been cancelled",
+    "tokens": [
+      "order",
+      "placed",
+      "by",
+      "mistake",
+      "orders",
+      "cancel",
+      "order",
+      "contact",
+      "support",
+      "your",
+      "order",
+      "has",
+      "been",
+      "cancelled"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Unable to cancel order",
+      "Category": "Orders",
+      "Solution": "Explain policy",
+      "Alternate Solution": "Return later",
+      "Company Response": "Order cancellation window has passed."
+    },
+    "cleaned_text": "unable to cancel order orders explain policy return later order cancellation window has passed",
+    "tokens": [
+      "unable",
+      "to",
+      "cancel",
+      "order",
+      "orders",
+      "explain",
+      "policy",
+      "return",
+      "later",
+      "order",
+      "cancellation",
+      "window",
+      "has",
+      "passed"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Modify order request",
+      "Category": "Orders",
+      "Solution": "Allow before dispatch",
+      "Alternate Solution": "Cancel and reorder",
+      "Company Response": "Please modify before dispatch."
+    },
+    "cleaned_text": "modify order request orders allow before dispatch cancel and reorder please modify before dispatch",
+    "tokens": [
+      "modify",
+      "order",
+      "request",
+      "orders",
+      "allow",
+      "before",
+      "dispatch",
+      "cancel",
+      "and",
+      "reorder",
+      "please",
+      "modify",
+      "before",
+      "dispatch"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order not visible",
+      "Category": "Orders",
+      "Solution": "Refresh account",
+      "Alternate Solution": "Check backend",
+      "Company Response": "We are checking your order details."
+    },
+    "cleaned_text": "order not visible orders refresh account check backend we are checking your order details",
+    "tokens": [
+      "order",
+      "not",
+      "visible",
+      "orders",
+      "refresh",
+      "account",
+      "check",
+      "backend",
+      "we",
+      "are",
+      "checking",
+      "your",
+      "order",
+      "details"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Duplicate order placed",
+      "Category": "Orders",
+      "Solution": "Cancel duplicate",
+      "Alternate Solution": "Refund extra",
+      "Company Response": "We have cancelled the duplicate order."
+    },
+    "cleaned_text": "duplicate order placed orders cancel duplicate refund extra we have cancelled the duplicate order",
+    "tokens": [
+      "duplicate",
+      "order",
+      "placed",
+      "orders",
+      "cancel",
+      "duplicate",
+      "refund",
+      "extra",
+      "we",
+      "have",
+      "cancelled",
+      "the",
+      "duplicate",
+      "order"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order stuck in processing",
+      "Category": "Orders",
+      "Solution": "Check status",
+      "Alternate Solution": "Escalate issue",
+      "Company Response": "We are resolving the processing delay."
+    },
+    "cleaned_text": "order stuck in processing orders check status escalate issue we are resolving the processing delay",
+    "tokens": [
+      "order",
+      "stuck",
+      "in",
+      "processing",
+      "orders",
+      "check",
+      "status",
+      "escalate",
+      "issue",
+      "we",
+      "are",
+      "resolving",
+      "the",
+      "processing",
+      "delay"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order confirmation not received",
+      "Category": "Orders",
+      "Solution": "Resend confirmation",
+      "Alternate Solution": "Check email",
+      "Company Response": "Confirmation has been resent."
+    },
+    "cleaned_text": "order confirmation not received orders resend confirmation check email confirmation has been resent",
+    "tokens": [
+      "order",
+      "confirmation",
+      "not",
+      "received",
+      "orders",
+      "resend",
+      "confirmation",
+      "check",
+      "email",
+      "confirmation",
+      "has",
+      "been",
+      "resent"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Invoice not available",
+      "Category": "Orders",
+      "Solution": "Send invoice",
+      "Alternate Solution": "Download option",
+      "Company Response": "Invoice is now available."
+    },
+    "cleaned_text": "invoice not available orders send invoice download option invoice is now available",
+    "tokens": [
+      "invoice",
+      "not",
+      "available",
+      "orders",
+      "send",
+      "invoice",
+      "download",
+      "option",
+      "invoice",
+      "is",
+      "now",
+      "available"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order shipped incorrectly",
+      "Category": "Orders",
+      "Solution": "Assist return",
+      "Alternate Solution": "Refund",
+      "Company Response": "We will help you return the order."
+    },
+    "cleaned_text": "order shipped incorrectly orders assist return refund we will help you return the order",
+    "tokens": [
+      "order",
+      "shipped",
+      "incorrectly",
+      "orders",
+      "assist",
+      "return",
+      "refund",
+      "we",
+      "will",
+      "help",
+      "you",
+      "return",
+      "the",
+      "order"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Order delayed due to stock",
+      "Category": "Orders",
+      "Solution": "Inform timeline",
+      "Alternate Solution": "Offer cancellation",
+      "Company Response": "Item will be restocked soon."
+    },
+    "cleaned_text": "order delayed due to stock orders inform timeline offer cancellation item will be restocked soon",
+    "tokens": [
+      "order",
+      "delayed",
+      "due",
+      "to",
+      "stock",
+      "orders",
+      "inform",
+      "timeline",
+      "offer",
+      "cancellation",
+      "item",
+      "will",
+      "be",
+      "restocked",
+      "soon"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Product damaged after use",
+      "Category": "Returns",
+      "Solution": "Check warranty",
+      "Alternate Solution": "Reject claim",
+      "Company Response": "Please check warranty coverage."
+    },
+    "cleaned_text": "product damaged after use returns check warranty reject claim please check warranty coverage",
+    "tokens": [
+      "product",
+      "damaged",
+      "after",
+      "use",
+      "returns",
+      "check",
+      "warranty",
+      "reject",
+      "claim",
+      "please",
+      "check",
+      "warranty",
+      "coverage"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Late return request",
+      "Category": "Returns",
+      "Solution": "Reject request",
+      "Alternate Solution": "Offer discount",
+      "Company Response": "Return window has expired."
+    },
+    "cleaned_text": "late return request returns reject request offer discount return window has expired",
+    "tokens": [
+      "late",
+      "return",
+      "request",
+      "returns",
+      "reject",
+      "request",
+      "offer",
+      "discount",
+      "return",
+      "window",
+      "has",
+      "expired"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Used product return request",
+      "Category": "Returns",
+      "Solution": "Reject return",
+      "Alternate Solution": "Offer support",
+      "Company Response": "Used items are not eligible for return."
+    },
+    "cleaned_text": "used product return request returns reject return offer support used items are not eligible for return",
+    "tokens": [
+      "used",
+      "product",
+      "return",
+      "request",
+      "returns",
+      "reject",
+      "return",
+      "offer",
+      "support",
+      "used",
+      "items",
+      "are",
+      "not",
+      "eligible",
+      "for",
+      "return"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Packaging missing for return",
+      "Category": "Returns",
+      "Solution": "Reject return",
+      "Alternate Solution": "Partial refund",
+      "Company Response": "Original packaging required."
+    },
+    "cleaned_text": "packaging missing for return returns reject return partial refund original packaging required",
+    "tokens": [
+      "packaging",
+      "missing",
+      "for",
+      "return",
+      "returns",
+      "reject",
+      "return",
+      "partial",
+      "refund",
+      "original",
+      "packaging",
+      "required"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Return refund partial",
+      "Category": "Returns",
+      "Solution": "Explain deduction",
+      "Alternate Solution": "Escalate case",
+      "Company Response": "Refund adjusted as per policy."
+    },
+    "cleaned_text": "return refund partial returns explain deduction escalate case refund adjusted as per policy",
+    "tokens": [
+      "return",
+      "refund",
+      "partial",
+      "returns",
+      "explain",
+      "deduction",
+      "escalate",
+      "case",
+      "refund",
+      "adjusted",
+      "as",
+      "per",
+      "policy"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "High delay complaint",
+      "Category": "Delivery",
+      "Solution": "Priority delivery",
+      "Alternate Solution": "Compensation",
+      "Company Response": "We are expediting your delivery."
+    },
+    "cleaned_text": "high delay complaint delivery priority delivery compensation we are expediting your delivery",
+    "tokens": [
+      "high",
+      "delay",
+      "complaint",
+      "delivery",
+      "priority",
+      "delivery",
+      "compensation",
+      "we",
+      "are",
+      "expediting",
+      "your",
+      "delivery"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Severe payment issue",
+      "Category": "Payments",
+      "Solution": "Immediate refund",
+      "Alternate Solution": "Escalate urgent",
+      "Company Response": "Your issue is being handled urgently."
+    },
+    "cleaned_text": "severe payment issue payments immediate refund escalate urgent your issue is being handled urgently",
+    "tokens": [
+      "severe",
+      "payment",
+      "issue",
+      "payments",
+      "immediate",
+      "refund",
+      "escalate",
+      "urgent",
+      "your",
+      "issue",
+      "is",
+      "being",
+      "handled",
+      "urgently"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Critical account issue",
+      "Category": "Account",
+      "Solution": "Immediate support",
+      "Alternate Solution": "Escalate team",
+      "Company Response": "We are prioritizing your request."
+    },
+    "cleaned_text": "critical account issue account immediate support escalate team we are prioritizing your request",
+    "tokens": [
+      "critical",
+      "account",
+      "issue",
+      "account",
+      "immediate",
+      "support",
+      "escalate",
+      "team",
+      "we",
+      "are",
+      "prioritizing",
+      "your",
+      "request"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Major app bug",
+      "Category": "Technical",
+      "Solution": "Fix update",
+      "Alternate Solution": "Temporary workaround",
+      "Company Response": "Our team is working on a fix."
+    },
+    "cleaned_text": "major app bug technical fix update temporary workaround our team is working on a fix",
+    "tokens": [
+      "major",
+      "app",
+      "bug",
+      "technical",
+      "fix",
+      "update",
+      "temporary",
+      "workaround",
+      "our",
+      "team",
+      "is",
+      "working",
+      "on",
+      "a",
+      "fix"
+    ]
+  },
+  {
+    "original": {
+      "Trouble": "Special offer complaint",
+      "Category": "Offers",
+      "Solution": "Provide new offer",
+      "Alternate Solution": "Escalate case",
+      "Company Response": "We will provide a better offer."
+    },
+    "cleaned_text": "special offer complaint offers provide new offer escalate case we will provide a better offer",
+    "tokens": [
+      "special",
+      "offer",
+      "complaint",
+      "offers",
+      "provide",
+      "new",
+      "offer",
+      "escalate",
+      "case",
+      "we",
+      "will",
+      "provide",
+      "a",
+      "better",
+      "offer"
+    ]
+  }
+]
