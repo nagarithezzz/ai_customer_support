@@ -5,6 +5,7 @@ const API_URL = "http://127.0.0.1:8000/generate-response";
 
 function App() {
   const [query, setQuery] = useState("");
+  const [mode, setMode] = useState("strict");
   const [response, setResponse] = useState("");
   const [documents, setDocuments] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -29,7 +30,7 @@ function App() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ query: trimmedQuery }),
+        body: JSON.stringify({ query: trimmedQuery, mode }),
       });
 
       const data = await apiResponse.json();
@@ -66,6 +67,20 @@ function App() {
           onChange={(e) => setQuery(e.target.value)}
           disabled={loading}
         />
+
+        <label htmlFor="mode" className="label mode-label">
+          Response Mode
+        </label>
+        <select
+          id="mode"
+          className="mode-select"
+          value={mode}
+          onChange={(e) => setMode(e.target.value)}
+          disabled={loading}
+        >
+          <option value="strict">Strict</option>
+          <option value="friendly">Friendly</option>
+        </select>
 
         <button
           type="button"

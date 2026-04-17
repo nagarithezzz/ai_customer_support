@@ -34,6 +34,7 @@ documents: list[dict[str, Any]] = []
 
 class QueryRequest(BaseModel):
     query: str
+    mode: str = "strict"
 
 
 @app.on_event("startup")
@@ -70,7 +71,7 @@ def generate_support_response(payload: QueryRequest) -> dict[str, Any]:
         if not docs or not scores or max(scores) < SCORE_THRESHOLD:
             return {"response": ESCALATE_MESSAGE, "documents": []}
 
-        result = generate_response(query, docs)
+        result = generate_response(query, docs, payload.mode)
         return {"response": result, "documents": docs}
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Failed to generate response: {e}") from e
